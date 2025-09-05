@@ -1,6 +1,5 @@
 import { defineComponent, onMounted } from 'vue';
-import { initChallenges } from 'botbye-client';
-import type { TBotByeOptions } from './type';
+import { initChallenges, type TInitChallengesOptions } from 'botbye-client';
 
 const botByeComponentProps = {
   clientKey: { type: String, required: true },
@@ -11,7 +10,7 @@ const botByeComponentProps = {
 export const BotByeComponent = defineComponent({
   name: 'BotByeComponent',
   props: botByeComponentProps,
-  setup(props: TBotByeOptions) {
+  setup(props: TInitChallengesOptions) {
     onMounted(() => {
       initChallenges({ ...props })
     });
