@@ -1,0 +1,26 @@
+{
+  "name": "vue-donny-test-npm",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vue-tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2",
+    "vue-tsc": "^3.0.6"
+  },
+  "dependencies": {
+    "botbye-client": "^1.0.12"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  }
+}
